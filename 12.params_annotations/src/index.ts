@@ -15,27 +15,3 @@ const AreaOfRectangle = (r: Rectangle): number => {
 };
 
 console.log(AreaOfRectangle({ l: 10, b: 5 }));
-
-// 03. Optional params in functions
-
-const logger = (str?: string): string => {
-    const txt = str ? str.toLocaleUpperCase() : 'default';
-    return `Hello, ${txt}`;
-};
-
-const logger1 = (str: string = 'default'): string => {
-    return str.toLocaleUpperCase();
-};
-
-// if you give optional in functions you need to give default value or else it'll become undefined
-
-// 04. in functions if you give more than one params order also so important in Typescript
-
-const serverConnect = (host: string, port: number, mode: string): string => {
-    const msg = `${host} is running on PORT ${port} on ${mode} mode`;
-    return msg;
-};
-
-console.log(serverConnect('localhost', 8080, 'development'));
-
-// look the order wise params
