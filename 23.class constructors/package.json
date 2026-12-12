@@ -1,7 +1,7 @@
 {
-  "name": "22.promise utils",
+  "name": "23.class constructors",
   "version": "1.0.0",
-  "description": "Awaited and Promise utils on TS",
+  "description": "Constructor types in classes on TS",
   "main": "index.js",
   "scripts": {
     "build": "tsc -p tsconfig.json",
